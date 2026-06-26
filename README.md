@@ -1,4 +1,4 @@
-# 🎬 TMDB Movies - Analytics Dashboard
+# TMDB Movies - Analytics Dashboard
 
 Interactive Streamlit dashboard for the TMDB movies dataset. It shows the full
 exploratory data analysis (EDA) report: descriptive statistics, data cleaning,
